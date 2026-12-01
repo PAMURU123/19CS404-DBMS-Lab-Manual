@@ -1,4 +1,6 @@
 # Experiment 8: PL/SQL Cursor Programs
+## NAME:PAMURU VENKATESH
+## REG NO.:212224040230
 
 ## AIM
 To write and execute PL/SQL programs using cursors and exception handling to manage runtime errors effectively and display appropriate messages.
